@@ -44,7 +44,7 @@ Automaattisesti generoitu YAML-tiedostosta json-esimerkit/kaavoitus/kaavamuutos/
             6685481.118923966
           ],
           [
-            25490527.56869203,
+            25490527.568692028,
             6685450.154434912
           ],
           [
@@ -129,7 +129,7 @@ Automaattisesti generoitu YAML-tiedostosta json-esimerkit/kaavoitus/kaavamuutos/
                 6685481.118923966
               ],
               [
-                25490527.56869203,
+                25490527.568692028,
                 6685450.154434912
               ],
               [
@@ -198,7 +198,7 @@ Automaattisesti generoitu YAML-tiedostosta json-esimerkit/kaavoitus/kaavamuutos/
                 6685481.118923966
               ],
               [
-                25490527.56869203,
+                25490527.568692028,
                 6685450.154434912
               ],
               [
