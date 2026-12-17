@@ -220,7 +220,7 @@ Automaattisesti generoitu YAML-tiedostosta json-esimerkit/kaavoitus/korkeusasema
           "type": "http://uri.suomi.fi/codelist/rytj/RY_Kaavamaarayslaji/code/rakennustenRakenteidenJaLaitteidenAlinKorkeusasema",
           "value": {
             "dataType": "Decimal",
-            "number": 25,
+            "number": 25.0,
             "unitOfMeasure": "m"
           }
         }
