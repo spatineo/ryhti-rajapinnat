@@ -80,7 +80,7 @@ Huomaa, että tiedoston sisältö ei ole täysin realistinen.
           "fin": "§1234"
         },
         "name": "http://uri.suomi.fi/codelist/rytj/AlueidenkayttopaatoksenNimi/code/0101",
-        "typeOfDecisionMaker": null,
+        "typeOfDecisionMaker": "http://uri.suomi.fi/codelist/rytj/PaatoksenTekija/code/02",
         "decisionMaker": {
           "bindingPlotDivisionOperatorKey": "40a5adc2-b754-477f-a062-834d4a0539c1",
           "organizationName": "Kunnan X kiinteistötoimitusosasto"
@@ -90,36 +90,6 @@ Huomaa, että tiedoston sisältö ei ole täysin realistinen.
         "bindingPlotDivisionKey": "2b77ed86-8451-4e12-8a1a-381bf46fcb75",
         "periodOfValidity": {
           "begin": "2025-12-01"
-        },
-        "geographicalArea": {
-          "srid": "3879",
-          "geometry": {
-            "type": "Polygon",
-            "coordinates": [
-              [
-                [
-                  25476550.07917,
-                  7107279.10026
-                ],
-                [
-                  25476841.76917,
-                  7107240.9694
-                ],
-                [
-                  25476865.15442,
-                  7107475.9019
-                ],
-                [
-                  25476552.54112,
-                  7107486.97211
-                ],
-                [
-                  25476550.07917,
-                  7107279.10026
-                ]
-              ]
-            ]
-          }
         },
         "plotDivisionPlots": [
           {
@@ -135,7 +105,7 @@ Huomaa, että tiedoston sisältö ei ole täysin realistinen.
               "http://uri.suomi.fi/codelist/rytj/RY_Kaavamaarayslaji/code/liikerakennustenAlue"
             ],
             "areaReservationLetterIdentifier": "AL",
-            "volumeOfBuilding": {
+            "permittedBuildingArea": {
               "dataType": "PositiveNumeric",
               "number": 150,
               "unitOfMeasure": "k-m2"
@@ -148,8 +118,7 @@ Huomaa, että tiedoston sisältö ei ole täysin realistinen.
                   "number": 60742,
                   "unitOfMeasure": "m2"
                 },
-                "fullyIncluded": false,
-                "propertyIdentifier": ".977-9-51-9"
+                "propertyIdentifier": "97700900510009"
               }
             ],
             "relatedPlans": [
@@ -203,7 +172,7 @@ Huomaa, että tiedoston sisältö ei ole täysin realistinen.
               "http://uri.suomi.fi/codelist/rytj/RY_Kaavamaarayslaji/code/liikerakennustenAlue"
             ],
             "areaReservationLetterIdentifier": "AL",
-            "volumeOfBuilding": {
+            "permittedBuildingArea": {
               "dataType": "PositiveNumeric",
               "number": 150,
               "unitOfMeasure": "k-m2"
@@ -216,8 +185,7 @@ Huomaa, että tiedoston sisältö ei ole täysin realistinen.
                   "number": 29661,
                   "unitOfMeasure": "m2"
                 },
-                "fullyIncluded": false,
-                "propertyIdentifier": ".977-9-50-4"
+                "propertyIdentifier": "97700900500004"
               }
             ],
             "relatedPlans": [

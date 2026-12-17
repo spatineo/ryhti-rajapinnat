@@ -44,21 +44,6 @@ phases: #vaiheet, pakollinen
       bindingPlotDivisionKey: 2b77ed86-8451-4e12-8a1a-381bf46fcb75 #pakollinen
       periodOfValidity: #pakollinen
         begin: 2025-12-01
-      geographicalArea: #pakollinen
-        srid: '3879'
-        geometry:
-          type: Polygon
-          coordinates:
-            - - - 25476550.07917
-                - 7107279.100259999744594
-              - - 25476841.769170001149178
-                - 7107240.969399999827147
-              - - 25476865.15442
-                - 7107475.9019
-              - - 25476552.54112
-                - 7107486.972110000438988
-              - - 25476550.07917
-                - 7107279.100259999744594    
       plotDivisionPlots: # pakollinen
         - plotDivisionPlotKey: 77859c78-dcf9-408c-94a3-6f282d43e422 #pakollinen
           plotDivisionPlotIdentifier: '1' #tonttijakotontin tunnus, pakollinen
@@ -66,23 +51,27 @@ phases: #vaiheet, pakollinen
             dataType: PositiveNumeric
             number: 60742
             unitOfMeasure: m2
-          #projectedArea: # 3-ulotteisen tonttijakotontin (pintaan) projisoitu pinta-ala, vain 3D-tontit
           areaReservations: #kaavassa osoitettu tontin aluevaraus, pakollinen
             - http://uri.suomi.fi/codelist/rytj/RY_Kaavamaarayslaji/code/asumisenAlue
             - http://uri.suomi.fi/codelist/rytj/RY_Kaavamaarayslaji/code/liikerakennustenAlue
           areaReservationLetterIdentifier: AL #aluevarauksen kirjaintunnus, pakollinen. Pitääkö olla indeksinumero mukana? 
-          volumeOfBuilding: #abs. sallittu kerrosala, pakollinen
+          #areaReservationTitle: #lokalisoitu merkkijono
+          #  fin: Asunto- ja liikerakennusten korttelialue
+          permittedBuildingArea: #sallittu rakennusala (m2), kerrosala
             dataType: PositiveNumeric
             number: 150
             unitOfMeasure: k-m2
+          #permittedBuildingVolume: #sallittu rakennustilavuus (m3)
+          #  dataType: PositiveNumeric
+          #  number: 500
+          #  unitOfMeasure: m3
           motherProperties: #muodostajakiinteistöt, pakollinen
             - motherPropertyKey: 6d438cc6-80b5-4910-8c4a-bd7e8af4a917
               containedArea: #pakollinen
                 dataType: PositiveNumeric
                 number: 60742
                 unitOfMeasure: m2
-              fullyIncluded: false #pakollinen
-              propertyIdentifier: .977-9-51-9 #kiinteistötunnus
+              propertyIdentifier: '97700900510009' #kiinteistötunnus
               #unseparatedParcelIdentifier:  #määräaalatunnus  
           #relationToBasicProperty: http://uri.suomi.fi/codelist/rytj/RY_SuhdePeruskiinteistoon/code/102 #suhde peruskiinteistöön, vain 3D-tonteille, koodisto; http://uri.suomi.fi/codelist/rytj/RY_SuhdePeruskiinteistoon
           relatedPlans: #liittyvät kaavat, pakollinen
@@ -104,7 +93,6 @@ phases: #vaiheet, pakollinen
                     - 7107257.302729999646544
                   - - 25476550.07917
                     - 7107279.100259999744594
-          #verticalLimit: #tontin korkeussuuntainen ylä- ja alaraja, vain 3D-tonteille
           #areaReservationRegulationUris: #viittaustunnukset kaavan aluevarausmääräyksiin, jotka koskevat tonttia, URI-muoto: https://uri.rakennetunymparistontietojarjestelma.fi/planregulation/{planregulationkey}
           #  - https://uri.rakennetunymparistontietojarjestelma.fi/planregulation/ece18b9-74d0-4067-a48e-b30577300e42
           #volumeOfBuildingRegulationUris: #viittaustunnukset kaavan rakennusoikeusmääräyksiin, jotka koskevat tonttia, URI-muoto: https://uri.rakennetunymparistontietojarjestelma.fi/planregulation/{planregulationkey}
@@ -116,23 +104,27 @@ phases: #vaiheet, pakollinen
             dataType: PositiveNumeric
             number: 29661
             unitOfMeasure: m2
-          #projectedArea: # 3-ulotteisen tonttijakotontin (pintaan) projisoitu pinta-ala, vain 3D-tontit
           areaReservations: #kaavassa osoitettu tontin aluevaraus, pakollinen
             - http://uri.suomi.fi/codelist/rytj/RY_Kaavamaarayslaji/code/asumisenAlue
             - http://uri.suomi.fi/codelist/rytj/RY_Kaavamaarayslaji/code/liikerakennustenAlue
           areaReservationLetterIdentifier: AL #aluevarauksen kirjaintunnus, pakollinen. Pitääkö olla indeksinumero mukana? 
-          volumeOfBuilding: #abs. sallittu kerrosala, pakollinen
+          #areaReservationTitle: #lokalisoitu merkkijono
+          #  fin: Asunto- ja liikerakennusten korttelialue
+          permittedBuildingArea: #sallittu rakennusala (m2), kerrosala
             dataType: PositiveNumeric
             number: 150
             unitOfMeasure: k-m2
+          #permittedBuildingVolume: #sallittu rakennustilavuus (m3)
+          #  dataType: PositiveNumeric
+          #  number: 500
+          #  unitOfMeasure: m3
           motherProperties: #muodostajakiinteistöt, pakollinen
             - motherPropertyKey: 1adf0809-5c8e-4aca-a2c7-80d01645d702
               containedArea: #pakollinen
                 dataType: PositiveNumeric
                 number: 29661
                 unitOfMeasure: m2
-              fullyIncluded: false #pakollinen
-              propertyIdentifier: .977-9-50-4 #kiinteistötunnus
+              propertyIdentifier: '97700900500004' #kiinteistötunnus
               #unseparatedParcelIdentifier:  #määräaalatunnus
           relationToBasicProperty: http://uri.suomi.fi/codelist/rytj/RY_SuhdePeruskiinteistoon/code/102 #suhde peruskiinteistöön, vain 3D-tonteille, koodisto; http://uri.suomi.fi/codelist/rytj/RY_SuhdePeruskiinteistoon,
           relatedPlans: #liittyvät kaavat, pakollinen
@@ -154,7 +146,6 @@ phases: #vaiheet, pakollinen
                     - 7107240.969399999827147
                   - - 25476716.82392
                     - 7107257.302729999646544
-          #verticalLimit: #tontin korkeussuuntainen ylä- ja alaraja, vain 3D-tonteille
           #areaReservationRegulationUris: #viittaustunnukset kaavan aluevarausmääräyksiin, jotka koskevat tonttia, URI-muoto: https://uri.rakennetunymparistontietojarjestelma.fi/planregulation/{planregulationkey}
           #  - https://uri.rakennetunymparistontietojarjestelma.fi/planregulation/ece18b9-74d0-4067-a48e-b30577300e42
           #volumeOfBuildingRegulationUris: #viittaustunnukset kaavan rakennusoikeusmääräyksiin, jotka koskevat tonttia, URI-muoto: https://uri.rakennetunymparistontietojarjestelma.fi/planregulation/{planregulationkey}
